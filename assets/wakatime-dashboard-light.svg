@@ -12,7 +12,7 @@
 <text x="634" y="87" font-size="14" font-weight="400" text-anchor="start" fill="#57606a">Top Language</text>
 <text x="634" y="117" font-size="24" font-weight="650" text-anchor="start" fill="#24292f">Markdown</text>
 <text x="926" y="87" font-size="14" font-weight="400" text-anchor="start" fill="#57606a">Active Days</text>
-<text x="926" y="117" font-size="24" font-weight="650" text-anchor="start" fill="#24292f">2/7</text>
+<text x="926" y="117" font-size="24" font-weight="650" text-anchor="start" fill="#24292f">1/7</text>
 <text x="50" y="157" font-size="20" font-weight="650" text-anchor="start" fill="#24292f">Languages</text>
 <text x="58" y="188" font-size="15" font-weight="400" text-anchor="start" fill="#374151">Markdown</text>
 <rect x="230" y="177" width="758" height="7" rx="3.5" fill="#d8dee4"/>
@@ -36,18 +36,18 @@
 <text x="94" y="441" font-size="28" font-weight="700" text-anchor="start" fill="#24292f">Vibe Coding</text>
 <text x="50" y="467" font-size="12" font-weight="400" text-anchor="start" fill="#57606a">WAKATIME AI CODING · LAST 7 DAYS</text>
 <text x="50" y="502" font-size="14" font-weight="400" text-anchor="start" fill="#57606a">Total Tokens</text>
-<text x="50" y="530" font-size="24" font-weight="650" text-anchor="start" fill="#24292f">413K</text>
+<text x="50" y="530" font-size="24" font-weight="650" text-anchor="start" fill="#24292f">316K</text>
 <text x="342" y="502" font-size="14" font-weight="400" text-anchor="start" fill="#57606a">Input</text>
-<text x="342" y="530" font-size="24" font-weight="650" text-anchor="start" fill="#24292f">305K</text>
+<text x="342" y="530" font-size="24" font-weight="650" text-anchor="start" fill="#24292f">212K</text>
 <text x="634" y="502" font-size="14" font-weight="400" text-anchor="start" fill="#57606a">Output</text>
-<text x="634" y="530" font-size="24" font-weight="650" text-anchor="start" fill="#24292f">108K</text>
+<text x="634" y="530" font-size="24" font-weight="650" text-anchor="start" fill="#24292f">104K</text>
 <text x="926" y="502" font-size="14" font-weight="400" text-anchor="start" fill="#57606a">Cached</text>
 <text x="926" y="530" font-size="24" font-weight="650" text-anchor="start" fill="#24292f">0</text>
 <text x="50" y="566" font-size="20" font-weight="650" text-anchor="start" fill="#24292f">Model Usage</text>
 <text x="58" y="598" font-size="15" font-weight="400" text-anchor="start" fill="#374151">Unattributed</text>
 <rect x="251" y="587" width="737" height="7" rx="3.5" fill="#d8dee4"/>
 <rect x="251" y="587" width="737.00" height="7" rx="3.5" fill="#6e7781"/>
-<text x="1150" y="598" font-size="14" font-weight="400" text-anchor="end" fill="#57606a">413K  ·  100.0%</text>
+<text x="1150" y="598" font-size="14" font-weight="400" text-anchor="end" fill="#57606a">316K  ·  100.0%</text>
 <text x="50" y="705" font-size="14" font-weight="400" text-anchor="start" fill="#57606a">AI Sessions</text>
 <text x="1150" y="705" font-size="22" font-weight="650" text-anchor="end" fill="#24292f">3</text>
 </svg>
