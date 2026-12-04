@@ -6,9 +6,9 @@
 <text x="96" y="47" font-size="29" font-weight="700" text-anchor="start" fill="#24292f">Development Activity</text>
 <text x="1150" y="44" font-size="13" font-weight="500" text-anchor="end" fill="#57606a">LAST 7 DAYS</text>
 <text x="50" y="87" font-size="14" font-weight="400" text-anchor="start" fill="#57606a">Code Time</text>
-<text x="50" y="117" font-size="24" font-weight="650" text-anchor="start" fill="#24292f">38m</text>
+<text x="50" y="117" font-size="24" font-weight="650" text-anchor="start" fill="#24292f">36m</text>
 <text x="342" y="87" font-size="14" font-weight="400" text-anchor="start" fill="#57606a">Daily Average</text>
-<text x="342" y="117" font-size="24" font-weight="650" text-anchor="start" fill="#24292f">13m</text>
+<text x="342" y="117" font-size="24" font-weight="650" text-anchor="start" fill="#24292f">18m</text>
 <text x="634" y="87" font-size="14" font-weight="400" text-anchor="start" fill="#57606a">Top Language</text>
 <text x="634" y="117" font-size="24" font-weight="650" text-anchor="start" fill="#24292f">Markdown</text>
 <text x="926" y="87" font-size="14" font-weight="400" text-anchor="start" fill="#57606a">Active Days</text>
@@ -16,19 +16,19 @@
 <text x="50" y="157" font-size="20" font-weight="650" text-anchor="start" fill="#24292f">Languages</text>
 <text x="58" y="188" font-size="15" font-weight="400" text-anchor="start" fill="#374151">Markdown</text>
 <rect x="230" y="177" width="758" height="7" rx="3.5" fill="#d8dee4"/>
-<rect x="230" y="177" width="349.76" height="7" rx="3.5" fill="#6e7781"/>
-<text x="1150" y="188" font-size="14" font-weight="400" text-anchor="end" fill="#57606a">18m  ·  46.1%</text>
+<rect x="230" y="177" width="372.45" height="7" rx="3.5" fill="#6e7781"/>
+<text x="1150" y="188" font-size="14" font-weight="400" text-anchor="end" fill="#57606a">18m  ·  49.1%</text>
 <text x="58" y="217" font-size="15" font-weight="400" text-anchor="start" fill="#374151">Python</text>
 <rect x="230" y="206" width="758" height="7" rx="3.5" fill="#d8dee4"/>
-<rect x="230" y="206" width="226.61" height="7" rx="3.5" fill="#6e7781"/>
-<text x="1150" y="217" font-size="14" font-weight="400" text-anchor="end" fill="#57606a">11m  ·  29.9%</text>
+<rect x="230" y="206" width="241.30" height="7" rx="3.5" fill="#6e7781"/>
+<text x="1150" y="217" font-size="14" font-weight="400" text-anchor="end" fill="#57606a">11m  ·  31.8%</text>
 <text x="58" y="246" font-size="15" font-weight="400" text-anchor="start" fill="#374151">Other</text>
 <rect x="230" y="235" width="758" height="7" rx="3.5" fill="#d8dee4"/>
-<rect x="230" y="235" width="181.63" height="7" rx="3.5" fill="#6e7781"/>
-<text x="1150" y="246" font-size="14" font-weight="400" text-anchor="end" fill="#57606a">9m  ·  24.0%</text>
+<rect x="230" y="235" width="144.25" height="7" rx="3.5" fill="#6e7781"/>
+<text x="1150" y="246" font-size="14" font-weight="400" text-anchor="end" fill="#57606a">7m  ·  19.0%</text>
 <text x="50" y="352" font-size="20" font-weight="650" text-anchor="start" fill="#24292f">Tools</text>
 <text x="58" y="378" font-size="14" font-weight="400" text-anchor="start" fill="#57606a">Editors:</text>
-<text x="150" y="378" font-size="15" font-weight="400" text-anchor="start" fill="#374151">codex-vscode 83%   ·   CherryStudio 11%</text>
+<text x="150" y="378" font-size="15" font-weight="400" text-anchor="start" fill="#374151">codex-vscode 89%   ·   CherryStudio 11%</text>
 <line x1="599" x2="599" y1="362" y2="381" stroke="#d8dee4"/>
 <text x="626" y="378" font-size="14" font-weight="400" text-anchor="start" fill="#57606a">Operating Systems:</text>
 <text x="815" y="378" font-size="15" font-weight="400" text-anchor="start" fill="#374151">Windows 100%</text>
