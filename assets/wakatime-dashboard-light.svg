@@ -6,9 +6,9 @@
 <text x="96" y="47" font-size="29" font-weight="700" text-anchor="start" fill="#24292f">Development Activity</text>
 <text x="1150" y="44" font-size="13" font-weight="500" text-anchor="end" fill="#57606a">LAST 7 DAYS</text>
 <text x="50" y="87" font-size="14" font-weight="400" text-anchor="start" fill="#57606a">Code Time</text>
-<text x="50" y="117" font-size="24" font-weight="650" text-anchor="start" fill="#24292f">11h 20m</text>
+<text x="50" y="117" font-size="24" font-weight="650" text-anchor="start" fill="#24292f">8h 37m</text>
 <text x="342" y="87" font-size="14" font-weight="400" text-anchor="start" fill="#57606a">Daily Average</text>
-<text x="342" y="117" font-size="24" font-weight="650" text-anchor="start" fill="#24292f">2h 16m</text>
+<text x="342" y="117" font-size="24" font-weight="650" text-anchor="start" fill="#24292f">1h 26m</text>
 <text x="634" y="87" font-size="14" font-weight="400" text-anchor="start" fill="#57606a">Top Language</text>
 <text x="634" y="117" font-size="24" font-weight="650" text-anchor="start" fill="#24292f">Python</text>
 <text x="926" y="87" font-size="14" font-weight="400" text-anchor="start" fill="#57606a">Active Days</text>
@@ -16,19 +16,27 @@
 <text x="50" y="157" font-size="20" font-weight="650" text-anchor="start" fill="#24292f">Languages</text>
 <text x="58" y="188" font-size="15" font-weight="400" text-anchor="start" fill="#374151">Other</text>
 <rect x="230" y="177" width="758" height="7" rx="3.5" fill="#d8dee4"/>
-<rect x="230" y="177" width="653.67" height="7" rx="3.5" fill="#6e7781"/>
-<text x="1150" y="188" font-size="14" font-weight="400" text-anchor="end" fill="#57606a">9h 47m  ·  86.2%</text>
+<rect x="230" y="177" width="517.92" height="7" rx="3.5" fill="#6e7781"/>
+<text x="1150" y="188" font-size="14" font-weight="400" text-anchor="end" fill="#57606a">5h 53m  ·  68.3%</text>
 <text x="58" y="217" font-size="15" font-weight="400" text-anchor="start" fill="#374151">Python</text>
 <rect x="230" y="206" width="758" height="7" rx="3.5" fill="#d8dee4"/>
-<rect x="230" y="206" width="69.37" height="7" rx="3.5" fill="#6e7781"/>
-<text x="1150" y="217" font-size="14" font-weight="400" text-anchor="end" fill="#57606a">1h 2m  ·  9.2%</text>
-<text x="58" y="246" font-size="15" font-weight="400" text-anchor="start" fill="#374151">Markdown</text>
+<rect x="230" y="206" width="102.29" height="7" rx="3.5" fill="#6e7781"/>
+<text x="1150" y="217" font-size="14" font-weight="400" text-anchor="end" fill="#57606a">1h 10m  ·  13.5%</text>
+<text x="58" y="246" font-size="15" font-weight="400" text-anchor="start" fill="#374151">JavaScript</text>
 <rect x="230" y="235" width="758" height="7" rx="3.5" fill="#d8dee4"/>
-<rect x="230" y="235" width="34.96" height="7" rx="3.5" fill="#6e7781"/>
-<text x="1150" y="246" font-size="14" font-weight="400" text-anchor="end" fill="#57606a">31m  ·  4.6%</text>
+<rect x="230" y="235" width="72.82" height="7" rx="3.5" fill="#6e7781"/>
+<text x="1150" y="246" font-size="14" font-weight="400" text-anchor="end" fill="#57606a">50m  ·  9.6%</text>
+<text x="58" y="275" font-size="15" font-weight="400" text-anchor="start" fill="#374151">Markdown</text>
+<rect x="230" y="264" width="758" height="7" rx="3.5" fill="#d8dee4"/>
+<rect x="230" y="264" width="57.49" height="7" rx="3.5" fill="#6e7781"/>
+<text x="1150" y="275" font-size="14" font-weight="400" text-anchor="end" fill="#57606a">39m  ·  7.6%</text>
+<text x="58" y="304" font-size="15" font-weight="400" text-anchor="start" fill="#374151">CSS</text>
+<rect x="230" y="293" width="758" height="7" rx="3.5" fill="#d8dee4"/>
+<rect x="230" y="293" width="7.47" height="7" rx="3.5" fill="#6e7781"/>
+<text x="1150" y="304" font-size="14" font-weight="400" text-anchor="end" fill="#57606a">5m  ·  1.0%</text>
 <text x="50" y="352" font-size="20" font-weight="650" text-anchor="start" fill="#24292f">Tools</text>
 <text x="58" y="378" font-size="14" font-weight="400" text-anchor="start" fill="#57606a">Editors:</text>
-<text x="150" y="378" font-size="15" font-weight="400" text-anchor="start" fill="#374151">VS Code 33%   ·   MiniMaxCode 30%</text>
+<text x="150" y="378" font-size="15" font-weight="400" text-anchor="start" fill="#374151">MiniMaxCode 40%   ·   Unknown Editor 21%</text>
 <line x1="599" x2="599" y1="362" y2="381" stroke="#d8dee4"/>
 <text x="626" y="378" font-size="14" font-weight="400" text-anchor="start" fill="#57606a">Operating Systems:</text>
 <text x="815" y="378" font-size="15" font-weight="400" text-anchor="start" fill="#374151">Windows 100%</text>
@@ -61,5 +69,5 @@
 <rect x="251" y="674" width="1.50" height="7" rx="3.5" fill="#6e7781"/>
 <text x="1150" y="685" font-size="14" font-weight="400" text-anchor="end" fill="#57606a">126K  ·  0.1%</text>
 <text x="50" y="705" font-size="14" font-weight="400" text-anchor="start" fill="#57606a">AI Sessions</text>
-<text x="1150" y="705" font-size="22" font-weight="650" text-anchor="end" fill="#24292f">26</text>
+<text x="1150" y="705" font-size="22" font-weight="650" text-anchor="end" fill="#24292f">27</text>
 </svg>
