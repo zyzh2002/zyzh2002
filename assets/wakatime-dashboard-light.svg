@@ -6,45 +6,60 @@
 <text x="96" y="47" font-size="29" font-weight="700" text-anchor="start" fill="#24292f">Development Activity</text>
 <text x="1150" y="44" font-size="13" font-weight="500" text-anchor="end" fill="#57606a">LAST 7 DAYS</text>
 <text x="50" y="87" font-size="14" font-weight="400" text-anchor="start" fill="#57606a">Code Time</text>
-<text x="50" y="117" font-size="24" font-weight="650" text-anchor="start" fill="#24292f">1h 24m</text>
+<text x="50" y="117" font-size="24" font-weight="650" text-anchor="start" fill="#24292f">1h 19m</text>
 <text x="342" y="87" font-size="14" font-weight="400" text-anchor="start" fill="#57606a">Daily Average</text>
-<text x="342" y="117" font-size="24" font-weight="650" text-anchor="start" fill="#24292f">42m</text>
+<text x="342" y="117" font-size="24" font-weight="650" text-anchor="start" fill="#24292f">1h 19m</text>
 <text x="634" y="87" font-size="14" font-weight="400" text-anchor="start" fill="#57606a">Top Language</text>
 <text x="634" y="117" font-size="24" font-weight="650" text-anchor="start" fill="#24292f">JavaScript</text>
 <text x="926" y="87" font-size="14" font-weight="400" text-anchor="start" fill="#57606a">Active Days</text>
-<text x="926" y="117" font-size="24" font-weight="650" text-anchor="start" fill="#24292f">0/7</text>
+<text x="926" y="117" font-size="24" font-weight="650" text-anchor="start" fill="#24292f">2/7</text>
 <text x="50" y="157" font-size="20" font-weight="650" text-anchor="start" fill="#24292f">Languages</text>
 <text x="58" y="188" font-size="15" font-weight="400" text-anchor="start" fill="#374151">JavaScript</text>
 <rect x="230" y="177" width="758" height="7" rx="3.5" fill="#d8dee4"/>
-<rect x="230" y="177" width="448.96" height="7" rx="3.5" fill="#6e7781"/>
-<text x="1150" y="188" font-size="14" font-weight="400" text-anchor="end" fill="#57606a">50m  ·  59.2%</text>
+<rect x="230" y="177" width="475.08" height="7" rx="3.5" fill="#6e7781"/>
+<text x="1150" y="188" font-size="14" font-weight="400" text-anchor="end" fill="#57606a">50m  ·  62.7%</text>
 <text x="58" y="217" font-size="15" font-weight="400" text-anchor="start" fill="#374151">Other</text>
 <rect x="230" y="206" width="758" height="7" rx="3.5" fill="#d8dee4"/>
-<rect x="230" y="206" width="262.99" height="7" rx="3.5" fill="#6e7781"/>
-<text x="1150" y="217" font-size="14" font-weight="400" text-anchor="end" fill="#57606a">29m  ·  34.7%</text>
+<rect x="230" y="206" width="234.19" height="7" rx="3.5" fill="#6e7781"/>
+<text x="1150" y="217" font-size="14" font-weight="400" text-anchor="end" fill="#57606a">24m  ·  30.9%</text>
 <text x="58" y="246" font-size="15" font-weight="400" text-anchor="start" fill="#374151">CSS</text>
 <rect x="230" y="235" width="758" height="7" rx="3.5" fill="#d8dee4"/>
-<rect x="230" y="235" width="46.05" height="7" rx="3.5" fill="#6e7781"/>
-<text x="1150" y="246" font-size="14" font-weight="400" text-anchor="end" fill="#57606a">5m  ·  6.1%</text>
+<rect x="230" y="235" width="48.73" height="7" rx="3.5" fill="#6e7781"/>
+<text x="1150" y="246" font-size="14" font-weight="400" text-anchor="end" fill="#57606a">5m  ·  6.4%</text>
 <text x="50" y="352" font-size="20" font-weight="650" text-anchor="start" fill="#24292f">Tools</text>
 <text x="58" y="378" font-size="14" font-weight="400" text-anchor="start" fill="#57606a">Editors:</text>
-<text x="150" y="378" font-size="15" font-weight="400" text-anchor="start" fill="#374151">codex-vscode 59%   ·   Codex Vscode 32%</text>
+<text x="150" y="378" font-size="15" font-weight="400" text-anchor="start" fill="#374151">codex-vscode 62%   ·   Codex Vscode 28%</text>
 <line x1="599" x2="599" y1="362" y2="381" stroke="#d8dee4"/>
 <text x="626" y="378" font-size="14" font-weight="400" text-anchor="start" fill="#57606a">Operating Systems:</text>
 <text x="815" y="378" font-size="15" font-weight="400" text-anchor="start" fill="#374151">Windows 100%</text>
 <g fill="none" stroke="#24292f" stroke-width="2.3"><rect x="50" y="418" width="28" height="21" rx="5"/><path d="M64 418 v-5"/><circle cx="64" cy="411" r="1.5" fill="#24292f" stroke="none"/><circle cx="59" cy="429" r="1.5" fill="#24292f" stroke="none"/><circle cx="69" cy="429" r="1.5" fill="#24292f" stroke="none"/></g>
 <text x="94" y="441" font-size="28" font-weight="700" text-anchor="start" fill="#24292f">Vibe Coding</text>
-<text x="50" y="467" font-size="12" font-weight="400" text-anchor="start" fill="#57606a">No AI activity recorded</text>
+<text x="50" y="467" font-size="12" font-weight="400" text-anchor="start" fill="#57606a">WAKATIME AI CODING · LAST 7 DAYS</text>
 <text x="50" y="502" font-size="14" font-weight="400" text-anchor="start" fill="#57606a">Total Tokens</text>
-<text x="50" y="530" font-size="24" font-weight="650" text-anchor="start" fill="#24292f">0</text>
+<text x="50" y="530" font-size="24" font-weight="650" text-anchor="start" fill="#24292f">34.56M</text>
 <text x="342" y="502" font-size="14" font-weight="400" text-anchor="start" fill="#57606a">Input</text>
-<text x="342" y="530" font-size="24" font-weight="650" text-anchor="start" fill="#24292f">0</text>
+<text x="342" y="530" font-size="24" font-weight="650" text-anchor="start" fill="#24292f">7.44M</text>
 <text x="634" y="502" font-size="14" font-weight="400" text-anchor="start" fill="#57606a">Output</text>
-<text x="634" y="530" font-size="24" font-weight="650" text-anchor="start" fill="#24292f">0</text>
+<text x="634" y="530" font-size="24" font-weight="650" text-anchor="start" fill="#24292f">1.33M</text>
 <text x="926" y="502" font-size="14" font-weight="400" text-anchor="start" fill="#57606a">Cached</text>
-<text x="926" y="530" font-size="24" font-weight="650" text-anchor="start" fill="#24292f">0</text>
+<text x="926" y="530" font-size="24" font-weight="650" text-anchor="start" fill="#24292f">25.79M</text>
 <text x="50" y="566" font-size="20" font-weight="650" text-anchor="start" fill="#24292f">Model Usage</text>
-<text x="58" y="598" font-size="15" font-weight="400" text-anchor="start" fill="#57606a">No AI activity recorded</text>
+<text x="58" y="598" font-size="15" font-weight="400" text-anchor="start" fill="#374151">GPT</text>
+<rect x="251" y="587" width="737" height="7" rx="3.5" fill="#d8dee4"/>
+<rect x="251" y="587" width="283.53" height="7" rx="3.5" fill="#6e7781"/>
+<text x="1150" y="598" font-size="14" font-weight="400" text-anchor="end" fill="#57606a">13.30M  ·  38.5%</text>
+<text x="58" y="627" font-size="15" font-weight="400" text-anchor="start" fill="#374151">GLM</text>
+<rect x="251" y="616" width="737" height="7" rx="3.5" fill="#d8dee4"/>
+<rect x="251" y="616" width="232.73" height="7" rx="3.5" fill="#6e7781"/>
+<text x="1150" y="627" font-size="14" font-weight="400" text-anchor="end" fill="#57606a">10.91M  ·  31.6%</text>
+<text x="58" y="656" font-size="15" font-weight="400" text-anchor="start" fill="#374151">DeepSeek</text>
+<rect x="251" y="645" width="737" height="7" rx="3.5" fill="#d8dee4"/>
+<rect x="251" y="645" width="129.36" height="7" rx="3.5" fill="#6e7781"/>
+<text x="1150" y="656" font-size="14" font-weight="400" text-anchor="end" fill="#57606a">6.07M  ·  17.6%</text>
+<text x="58" y="685" font-size="15" font-weight="400" text-anchor="start" fill="#374151">Unattributed</text>
+<rect x="251" y="674" width="737" height="7" rx="3.5" fill="#d8dee4"/>
+<rect x="251" y="674" width="91.38" height="7" rx="3.5" fill="#6e7781"/>
+<text x="1150" y="685" font-size="14" font-weight="400" text-anchor="end" fill="#57606a">4.29M  ·  12.4%</text>
 <text x="50" y="705" font-size="14" font-weight="400" text-anchor="start" fill="#57606a">AI Sessions</text>
-<text x="1150" y="705" font-size="22" font-weight="650" text-anchor="end" fill="#24292f">4</text>
+<text x="1150" y="705" font-size="22" font-weight="650" text-anchor="end" fill="#24292f">3</text>
 </svg>
